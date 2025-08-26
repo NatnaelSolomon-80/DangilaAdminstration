@@ -1,0 +1,32 @@
+.contact-section {
+  background: linear-gradient(120deg, #e0eafc 0%, #cfdef3 100%);
+}
+.contact-section h1 {
+  font-size: 2.2rem;
+  color: #2e8b57;
+  margin: 24px 0 20px 0;
+}
+.contact-table {
+  width: 100%;
+  max-width: 480px;
+  margin: 24px auto 0 auto;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(46,139,87,0.08);
+  background: rgba(255,255,255,0.7);
+  border: 1px solid #2e8b5733;
+}
+.contact-row {
+  display: flex;
+}
+.contact-cell {
+  flex: 1;
+  padding: 1rem;
+  border-bottom: 1px solid #ddd;
+  font-size: 1.1rem;
+}
+.header .contact-cell {
+  background: #e5f3e9;
+  font-weight: 600;
+  color: #219150;
+}

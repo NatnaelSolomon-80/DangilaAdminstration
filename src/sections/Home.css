@@ -1,0 +1,31 @@
+.home-section {
+  background: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%);
+}
+.home-section h1 {
+  font-size: 3rem;
+  color: #3b82f6;
+  margin: 24px 0 12px 0;
+  text-shadow: 0 2px 8px rgba(59,130,246,0.06);
+}
+.home-section p {
+  font-size: 1.3rem;
+  color: #444;
+  margin-bottom: 16px;
+}
+.section-img {
+  width: 550px;
+  max-width: 85vw;
+  border-radius: 24px;
+  box-shadow: 0 10px 32px rgba(59,130,246,0.13);
+  margin-bottom: 18px;
+}
+@media (max-width: 600px) {
+  .section-img {
+    width: 95vw;
+    border-radius: 12px;
+    margin-bottom: 12px;
+  }
+  .home-section h1 {
+    font-size: 2rem;
+  }
+}

@@ -1,0 +1,15 @@
+.footer-glass {
+  width: 100vw;
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(12px) saturate(180%);
+  color: #2c3e50;
+  text-align: center;
+  padding: 14px 0;
+  position: relative;
+  bottom: 0;
+  font-size: 1.1rem;
+  margin-top: 0;
+  border-top: 1px solid #e0e0ff;
+  box-shadow: 0 -2px 14px rgba(60,60,120,0.08);
+  letter-spacing: 1px;
+}
