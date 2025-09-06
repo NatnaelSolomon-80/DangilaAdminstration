@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dangila City Government</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <div class="navbar">
+      <div class="navbar-logo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Emblem_of_Amhara_Region.svg" alt="Dangila City Logo" />
+        Dangila City
+      </div>
+      <div class="navbar-toggle" id="navbar-toggle">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="navbar-links" id="navbar-links">
+        <a href="#home" class="active">Home</a>
+        <a href="#services">Services</a>
+        <a href="#portal">311</a>
+        <a href="#news">News</a>
+        <a href="#events">Events</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button id="theme-toggle" aria-label="Toggle light/dark mode" title="Toggle light/dark mode" style="background:none;border:none;outline:none;cursor:pointer;font-size:1.3rem;color:#fff;margin-left:1rem;"><i class="fas fa-moon"></i></button>
+    </div>
+  </nav>
+  <!-- Hero / Home -->
+  <!-- <section class="hero" id="home">
+    <img class="hero-logo" src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Emblem_of_Amhara_Region.svg" alt="Dangila City Logo" />
+    <h1>Welcome to Dangila City Government</h1>
+    <p>Serving the people of Dangila with transparency, efficiency, and innovation. Access city services, stay informed, and connect with your community.</p>
+    <div class="hero-buttons">
+      <a href="#services">Explore Services</a>
+      <a href="#portal">Report an Issue (311)</a>
+      <a href="#benefits">Citizen Benefits</a>
+    </div>
+  </section> -->
+  <section class="hero" id="home">
+  <div class="hero-bg-anim"></div>
+  <div class="hero-content">
+    <img class="hero-logo drop-in" src="/images/dangila3.jpg" alt="Dangila City Logo" />
+    <h1 class="fade-in-up">Welcome to <span class="highlight">Dangila City Government</span></h1>
+    <p class="fade-in-up" style="animation-delay:0.2s;">Serving the people of Dangila with <span class="highlight">transparency</span>, <span class="highlight">efficiency</span>, and <span class="highlight">innovation</span>. Access city services, stay informed, and connect with your community.</p>
+    <div class="hero-buttons fade-in-up" style="animation-delay:0.4s;">
+      <a href="#services" class="btn-animate"><i class="fas fa-cogs"></i> Explore Services</a>
+      <a href="#portal" class="btn-animate"><i class="fas fa-bullhorn"></i> Report an Issue (311)</a>
+      <a href="#benefits" class="btn-animate"><i class="fas fa-gift"></i> Citizen Benefits</a>
+    </div>
+  </div>
+  <div class="hero-scroll-indicator">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</section>
+  <!-- Services -->
+  <section id="services">
+    <h2>City Services</h2>
+    <div class="services-cards">
+      <div class="service-card">
+        <i class="fas fa-home"></i>
+        <h3>Housing Assistance</h3>
+        <p>Affordable housing programs, rental support, and housing resources for residents.</p>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-bus"></i>
+        <h3>Public Transportation</h3>
+        <p>Bus schedules, route maps, and fare information for city transit.</p>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-leaf"></i>
+        <h3>Parks & Recreation</h3>
+        <p>Find parks, playgrounds, and recreational activities for all ages.</p>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-user-md"></i>
+        <h3>Health Services</h3>
+        <p>Clinics, vaccination sites, and health resources for the community.</p>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-graduation-cap"></i>
+        <h3>Education</h3>
+        <p>Schools, adult education, and learning opportunities in Dangila.</p>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-briefcase"></i>
+        <h3>Jobs & Employment</h3>
+        <p>Job listings, career resources, and employment support services.</p>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-shield-alt"></i>
+        <h3>Public Safety</h3>
+        <p>Police, fire, and emergency services for a safer Dangila.</p>
+      </div>
+      <div class="service-card">
+        <i class="fas fa-recycle"></i>
+        <h3>Sanitation</h3>
+        <p>Garbage collection, recycling, and street cleaning schedules.</p>
+      </div>
+    </div>
+  </section>
+  <!-- 311 Portal -->
+  <section id="portal">
+    <h2>311 Non-Emergency Portal</h2>
+    <form class="portal-form" id="portalForm">
+      <label for="issueType">Issue Type</label>
+      <select id="issueType" required>
+        <option value="">Select an issue</option>
+        <option>Pothole</option>
+        <option>Streetlight Out</option>
+        <option>Noise Complaint</option>
+        <option>Sanitation</option>
+        <option>Other</option>
+      </select>
+      <label for="location">Location</label>
+      <input type="text" id="location" placeholder="Enter address or landmark" required />
+      <label for="description">Description</label>
+      <textarea id="description" rows="3" placeholder="Describe the issue" required></textarea>
+      <button type="submit">Submit Report</button>
+      <div class="portal-success" id="portalSuccess" style="display:none;">Thank you! Your report has been received.</div>
+    </form>
+  </section>
+  <!-- News & Events -->
+  <section id="news">
+    <h2>City News</h2>
+    <div class="news-grid">
+      <div class="news-card">
+        <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=400&q=80" alt="News 1" />
+        <div class="news-card-content">
+          <h3>Dangila Launches New Community Park</h3>
+          <p>The city opens a new green space for families and children in the heart of Dangila.</p>
+          <div class="date">Sep 1, 2025</div>
+        </div>
+      </div>
+      <div class="news-card">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=400&q=80" alt="News 2" />
+        <div class="news-card-content">
+          <h3>Public Transit Upgrades Announced</h3>
+          <p>Major improvements to bus routes and schedules to better serve residents.</p>
+          <div class="date">Aug 28, 2025</div>
+        </div>
+      </div>
+      <div class="news-card">
+        <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80" alt="News 3" />
+        <div class="news-card-content">
+          <h3>Health Fair: Free Screenings</h3>
+          <p>Join us for a citywide health fair with free screenings and wellness resources.</p>
+          <div class="date">Aug 20, 2025</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="events">
+    <h2>Upcoming Events</h2>
+    <div class="news-grid">
+      <div class="news-card">
+        <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Event 1" />
+        <div class="news-card-content">
+          <h3>Dangila Cultural Festival</h3>
+          <p>Celebrate Dangila's rich heritage with music, food, and performances.</p>
+          <div class="date">Sep 15, 2025</div>
+        </div>
+      </div>
+      <div class="news-card">
+        <img src="https://images.unsplash.com/photo-1503676382389-4809596d5290?auto=format&fit=crop&w=400&q=80" alt="Event 2" />
+        <div class="news-card-content">
+          <h3>Job Fair 2025</h3>
+          <p>Meet local employers and explore new career opportunities in Dangila.</p>
+          <div class="date">Sep 22, 2025</div>
+        </div>
+      </div>
+      <div class="news-card">
+        <img src="https://images.unsplash.com/photo-1465101178521-c1a9136a3c5c?auto=format&fit=crop&w=400&q=80" alt="Event 3" />
+        <div class="news-card-content">
+          <h3>Clean City Day</h3>
+          <p>Join the community for a citywide cleanup and beautification event.</p>
+          <div class="date">Sep 29, 2025</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Benefits -->
+  <section id="benefits">
+    <h2>Citizen Benefits</h2>
+    <div class="benefits-list">
+      <div class="benefit-item">
+        <strong>Healthcare Access</strong>
+        <span>Free and low-cost clinics for eligible residents.</span>
+        <a href="#">Learn More</a>
+      </div>
+      <div class="benefit-item">
+        <strong>Education Grants</strong>
+        <span>Scholarships and grants for students and adult learners.</span>
+        <a href="#">Apply Now</a>
+      </div>
+      <div class="benefit-item">
+        <strong>Senior Services</strong>
+        <span>Support programs for senior citizens and caregivers.</span>
+        <a href="#">View Programs</a>
+      </div>
+      <div class="benefit-item">
+        <strong>Childcare Assistance</strong>
+        <span>Subsidized childcare for working families.</span>
+        <a href="#">Get Details</a>
+      </div>
+      <div class="benefit-item">
+        <strong>Job Training</strong>
+        <span>Free job training and placement services.</span>
+        <a href="#">Sign Up</a>
+      </div>
+      <div class="benefit-item">
+        <strong>Housing Support</strong>
+        <span>Rental assistance and affordable housing programs.</span>
+        <a href="#">See Options</a>
+      </div>
+    </div>
+  </section>
+  <!-- About / City Info -->
+  <section id="about">
+    <h2>About Dangila</h2>
+    <div class="about-container">
+      <div class="about-text">
+        <p>Dangila is a vibrant city known for its rich culture, beautiful parks, and strong community spirit. Our mission is to provide excellent public services and foster a safe, inclusive, and prosperous environment for all residents.</p>
+        <div class="counters">
+          <div class="counter">
+            <span class="count" data-count="120000">0</span>
+            <span class="label">Population</span>
+          </div>
+          <div class="counter">
+            <span class="count" data-count="24">0</span>
+            <span class="label">Parks</span>
+          </div>
+          <div class="counter">
+            <span class="count" data-count="18">0</span>
+            <span class="label">Facilities</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-img">
+        <img src="/images/dangila3.jpg" />
+      </div>
+    </div>
+  </section>
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-container">
+      <form class="contact-form" id="contactForm">
+        <label for="contactName">Name</label>
+        <input type="text" id="contactName" required />
+        <label for="contactEmail">Email</label>
+        <input type="email" id="contactEmail" required />
+        <label for="contactMessage">Message</label>
+        <textarea id="contactMessage" rows="3" required></textarea>
+        <button type="submit">Send Message</button>
+        <div class="contact-success" id="contactSuccess" style="display:none;">Thank you! We'll be in touch soon.</div>
+      </form>
+      <div class="contact-map">
+        <i class="fas fa-map-marker-alt"></i>&nbsp; Dangila, Ethiopia
+      </div>
+    </div>
+  </section>
+  <!-- Footer -->
+  <footer>
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#portal">311</a>
+      <a href="#news">News</a>
+      <a href="#events">Events</a>
+      <a href="#benefits">Benefits</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-contact-panel" style="display:flex;justify-content:center;gap:2.5rem;flex-wrap:wrap;margin-bottom:1rem;align-items:center;">
+      <span style="display:flex;align-items:center;gap:0.5rem;"><i class="fas fa-envelope"></i> info@dangilacity.gov</span>
+      <span style="display:flex;align-items:center;gap:0.5rem;"><i class="fas fa-phone"></i> +251 11 123 4567</span>
+      <span style="display:flex;align-items:center;gap:0.5rem;"><i class="fas fa-map-marker-alt"></i> Dangila, Ethiopia</span>
+    </div>
+    <div class="footer-social">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-youtube"></i></a>
+    </div>
+    <div class="footer-copyright">
+      &copy; 2025 Dangila City Government. All rights reserved.
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
